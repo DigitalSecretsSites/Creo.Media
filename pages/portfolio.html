@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portfolio — Creo Media</title>
+<meta name="description" content="Creo Media's portfolio — case studies, video work, photography, and results that prove content drives real growth."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="../css/creo.css"/>
+<link rel="stylesheet" href="../css/portfolio-page.css"/>
+<link rel="icon" type="image/jpeg" href="../assets/Creo,Logo.jpg"/>
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-brand">CREO<em>.</em></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+  <div class="loader-pct">Loading...</div>
+</div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">CREO<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+    <li><a href="academy.html">Academy</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Start Your Brief →</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="academy.html">Academy</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-cta">Start Your Brief →</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1400&q=80&auto=format')"></div>
+  <div class="page-hero-content">
+    <div class="page-hero-eyebrow">Our Work</div>
+    <h1 class="page-hero-title">THE <em>RESULTS</em><br>SPEAK</h1>
+    <p class="page-hero-sub">We don't just create pretty content. We create content that moves the needle. Here's the proof.</p>
+  </div>
+</div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <div class="filter-inner">
+    <button class="filter-btn active" data-filter="all">All Work</button>
+    <button class="filter-btn" data-filter="digital">Digital Management</button>
+    <button class="filter-btn" data-filter="video">Video Production</button>
+    <button class="filter-btn" data-filter="photo">Photography</button>
+    <button class="filter-btn" data-filter="podcast">Podcasting</button>
+    <button class="filter-btn" data-filter="design">Design</button>
+  </div>
+</div>
+
+<!-- PORTFOLIO SNAPSHOT -->
+<section class="portfolio-snap" id="portfolio">
+  <div class="port-top">
+    <div>
+      <div class="section-label reveal">Our Work</div>
+      <h2 class="port-title reveal">THE <em>RESULTS</em><br>SPEAK</h2>
+    </div>
+    <p class="port-intro reveal">We don't just create pretty content. We create content that moves the needle. Here's proof.</p>
+  </div>
+  <div class="port-grid">
+    <div class="port-card featured reveal">
+      <div class="port-visual">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=900&q=80&auto=format" alt="WR Planthire"/>
+        <div class="port-visual-overlay">
+          <div class="port-stat-big">0 → 100K+</div>
+          <div class="port-stat-label">Social Followers</div>
+        </div>
+      </div>
+      <div class="port-content">
+        <span class="port-tag">Digital Management · Content Creation</span>
+        <h3>WR Planthire: From Zero Social Presence to Industry Dominance</h3>
+        <p>When WR Planthire came to us, they had virtually no social media presence and were losing market visibility to competitors. Within 12 months, we transformed them into the most-followed plant hire brand in Southern Africa. Today, they're the undisputed industry leader with content that co-owner Alex Wirtz calls "German-level standard."</p>
+        <div class="port-metrics">
+          <div class="port-metric"><strong>0 → 100K+</strong><span>Instagram followers</span></div>
+          <div class="port-metric"><strong>3×</strong><span>Lead generation</span></div>
+          <div class="port-metric"><strong>#1</strong><span>Industry recognition</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card reveal">
+      <div class="port-visual" style="min-height:240px;">
+        <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&q=80&auto=format" alt="Nifa Academy"/>
+        <div class="port-visual-overlay">
+          <div class="port-stat-big" style="font-size:52px">Unknown → Voice</div>
+          <div class="port-stat-label">Industry Authority</div>
+        </div>
+      </div>
+      <div class="port-content">
+        <span class="port-tag">Content Creation · Brand Strategy</span>
+        <h3>Nifa Academy: From Unknown Educator to Financial Voice of Namibia</h3>
+        <p>The Nifa Academy CEO had valuable financial knowledge but no platform. We built a content engine that transformed her into Namibia's go-to voice in financial education. Today, she's regularly featured in media and her content drives student enrollment while establishing her as the country's premier financial educator.</p>
+        <div class="port-metrics">
+          <div class="port-metric"><strong>5×</strong><span>Student inquiries</span></div>
+          <div class="port-metric"><strong>12+</strong><span>Media features</span></div>
+          <div class="port-metric"><strong>#1</strong><span>Financial educator</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card reveal reveal-delay-1">
+      <div class="port-visual" style="min-height:240px;">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80&auto=format" alt="Creo Originals"/>
+        <div class="port-visual-overlay">
+          <div class="port-stat-big" style="font-size:52px">Local → Global</div>
+          <div class="port-stat-label">Content Reach</div>
+        </div>
+      </div>
+      <div class="port-content">
+        <span class="port-tag">Content Creation · Original Formats</span>
+        <h3>Creo Originals: From Namibian Concept to Viral Global Sensation</h3>
+        <p>We started with a simple idea: create content that puts Namibia on the global map. Our Blind Dating Show went from local experiment to international viral phenomenon, proving that African-made content can compete globally. Today, brands approach us to create original formats that capture attention worldwide.</p>
+        <div class="port-metrics">
+          <div class="port-metric"><strong>2M+</strong><span>Global views</span></div>
+          <div class="port-metric"><strong>15+</strong><span>Countries reached</span></div>
+          <div class="port-metric"><strong>100%</strong><span>Organic growth</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CASE STUDIES -->
+<section class="case-studies">
+  <div class="section-label reveal">Case Studies</div>
+  <h2 class="section-title reveal">BRAND <em>STORIES</em></h2>
+  <div class="cs-grid">
+
+    <!-- Case 1: Full Width -->
+    <div class="cs-card full-width reveal" data-category="digital video">
+      <div class="cs-visual">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80&auto=format" alt="WR Planthire"/>
+        <div class="cs-visual-stat">
+          <div class="cs-stat-num">10M+</div>
+          <div class="cs-stat-label">Views Generated</div>
+        </div>
+      </div>
+      <div class="cs-body">
+        <div class="cs-tag">Digital Management · Video Production · Strategy</div>
+        <h3>WR Planthire: German-Standard Content for Namibia's Biggest Fleet</h3>
+        <p>WR Planthire owns the largest plant hire fleet in Namibia. They needed content that matched their scale. We delivered a full content engine — social management, cinematic shoots, and a brand voice that positioned them as the undisputed industry leader.</p>
+        <div class="cs-metrics">
+          <div class="cs-metric"><strong>10M+</strong><span>Total views</span></div>
+          <div class="cs-metric"><strong>100K+</strong><span>Followers</span></div>
+          <div class="cs-metric"><strong>3×</strong><span>Engagement lift</span></div>
+        </div>
+        <div class="cs-quote">"Creo Media delivered German-level quality. The content they've built for us positions WR Planthire exactly where we want to be." — Alex Wirtz, Co-Owner</div>
+        <a href="contact.html" class="cs-cta-link">Get Similar Results →</a>
+      </div>
+    </div>
+
+    <!-- Case 2 -->
+    <div class="cs-card reveal" data-category="podcast">
+      <div class="cs-visual">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80&auto=format" alt="Podcast"/>
+        <div class="cs-visual-stat">
+          <div class="cs-stat-num">1K+</div>
+          <div class="cs-stat-label">Listeners in 60 Days</div>
+        </div>
+      </div>
+      <div class="cs-body">
+        <div class="cs-tag">Podcasting · Distribution</div>
+        <h3>Brand Podcast Launch: Zero to 1,000 Listeners</h3>
+        <p>We took a Namibian brand with expertise and no audience, and built them a podcast that hit 1,000 listeners within their first 60 days — through strategic format design, high-quality production, and smart distribution.</p>
+        <div class="cs-metrics">
+          <div class="cs-metric"><strong>1,000+</strong><span>Listeners</span></div>
+          <div class="cs-metric"><strong>60 Days</strong><span>To reach</span></div>
+        </div>
+        <a href="contact.html" class="cs-cta-link">Launch Your Podcast →</a>
+      </div>
+    </div>
+
+    <!-- Case 3 -->
+    <div class="cs-card reveal reveal-delay-1" data-category="video">
+      <div class="cs-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&q=80&auto=format" alt="Creo Originals"/>
+        <div class="cs-visual-stat">
+          <div class="cs-stat-num" style="font-size:52px">Viral</div>
+          <div class="cs-stat-label">Pan-African Reach</div>
+        </div>
+      </div>
+      <div class="cs-body">
+        <div class="cs-tag">Original Content · Viral Formats</div>
+        <h3>Creo Originals: Namibia Goes Viral</h3>
+        <p>We created our own content formats — including Namibia's first breakout blind dating show — that generated millions of views organically and proved African content belongs on the global stage.</p>
+        <div class="cs-metrics">
+          <div class="cs-metric"><strong>Millions</strong><span>Organic views</span></div>
+          <div class="cs-metric"><strong>Original</strong><span>Namibian formats</span></div>
+        </div>
+        <a href="contact.html" class="cs-cta-link">Create Your Format →</a>
+      </div>
+    </div>
+
+    <!-- Case 4 -->
+    <div class="cs-card reveal" data-category="digital">
+      <div class="cs-visual">
+        <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&q=80&auto=format" alt="Nifa Academy"/>
+        <div class="cs-visual-stat">
+          <div class="cs-stat-num" style="font-size:52px">Auth</div>
+          <div class="cs-stat-label">Market Authority</div>
+        </div>
+      </div>
+      <div class="cs-body">
+        <div class="cs-tag">Content Strategy · Thought Leadership</div>
+        <h3>Nifa Academy & Mopane Asset Management</h3>
+        <p>A content partnership with Namibia's top investment leaders. We built authority-driven content positioning the CEO as the go-to voice in financial education across the country.</p>
+        <div class="cs-metrics">
+          <div class="cs-metric"><strong>Authority</strong><span>Built at scale</span></div>
+          <div class="cs-metric"><strong>Multi-brand</strong><span>Unified voice</span></div>
+        </div>
+        <a href="contact.html" class="cs-cta-link">Build Your Authority →</a>
+      </div>
+    </div>
+
+    <!-- Case 5 -->
+    <div class="cs-card reveal reveal-delay-1" data-category="photo design">
+      <div class="cs-visual">
+        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=600&q=80&auto=format" alt="Photography"/>
+        <div class="cs-visual-stat">
+          <div class="cs-stat-num" style="font-size:42px">Brand</div>
+          <div class="cs-stat-label">Visual Identity</div>
+        </div>
+      </div>
+      <div class="cs-body">
+        <div class="cs-tag">Photography · Brand Design</div>
+        <h3>Premium Brand Photography for the Namibian Market</h3>
+        <p>From product shoots to executive portraits and event coverage — our photography elevates brands from local to world-class. Every frame tells a story that sells.</p>
+        <div class="cs-metrics">
+          <div class="cs-metric"><strong>Premium</strong><span>Visual quality</span></div>
+          <div class="cs-metric"><strong>Brand-first</strong><span>Strategic shots</span></div>
+        </div>
+        <a href="contact.html" class="cs-cta-link">Book a Shoot →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INSTAGRAM / RECENT CONTENT -->
+<section class="ig-section">
+  <div class="section-label reveal">Latest Content</div>
+  <h2 class="section-title reveal">RECENT <em>WORK</em></h2>
+  <p style="font-size:14px;color:#777;margin-top:12px;max-width:440px" class="reveal">Follow <a href="https://instagram.com/creomedia.na" style="color:var(--ember);font-weight:600">@creomedia.na</a> for our latest content, behind-the-scenes, and brand stories.</p>
+  <div class="ig-grid reveal">
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">📷</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">🎬</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">👥</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">💻</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">🎙️</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">📸</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">🏗️</div></div>
+    <div class="ig-item"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=400&q=80&auto=format" alt="Instagram post"/><div class="ig-overlay">🎥</div></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO CTA -->
+<section class="portfolio-cta">
+  <div class="cta-visual">
+    <img class="cta-bg" src="../assets/WD.jpeg" alt="Portfolio CTA Background"/>
+    <div class="cta-overlay"></div>
+  </div>
+  <div class="cta-content">
+    <h2 class="reveal">YOUR BRAND<br>COULD BE <em>NEXT</em></h2>
+    <p class="reveal">We have capacity for 3 new clients this quarter. If you're serious about growth, let's talk before those spots are taken.</p>
+    <div class="portfolio-cta-btns reveal">
+      <a href="contact.html" class="btn-ember">Claim Your Spot →</a>
+      <a href="services.html" class="btn-ghost">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-logo">CREO<em>.</em></div>
+      <p class="footer-brand">Namibia's creative content partner. Born in Windhoek. Built for Africa.</p>
+      <div class="footer-socials">
+        <a href="https://instagram.com/creomedia.na" class="footer-social" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com/@morethanlogic" class="footer-social" target="_blank" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="https://tiktok.com/@creomedia.na" class="footer-social" target="_blank" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/264812442161" class="footer-social" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html#digital">Digital Management</a></li><li><a href="services.html#content">Content Creation</a></li><li><a href="services.html#podcasting">Podcasting</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="academy.html">Academy</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:hello@ilovecreomedia.com">hello@ilovecreomedia.com</a></li><li><a href="https://wa.me/264812442161">+264 81 244 2161</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Creo Media. All rights reserved.</div>
+    <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+<a href="https://wa.me/264812442161" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<a href="#" class="back-top" id="backTop">↑</a>
+<div class="cookie-bar" id="cookieBar">
+  <p>We use cookies. <a href="#">Learn more</a></p>
+  <div class="cookie-btns">
+    <button class="cookie-accept" onclick="acceptCookies()">Accept</button>
+    <button class="cookie-dismiss" onclick="dismissCookies()">Dismiss</button>
+  </div>
+</div>
+
+<script src="../js/creo.js"></script>
+<script>
+// ── Video Carousel ──────────────────────────────────────────
+(function() {
+  const track = document.getElementById('vcTrack');
+  const slides = track.querySelectorAll('.vc-slide');
+  const dots = document.querySelectorAll('.vc-dot');
+  const counter = document.getElementById('vcCounter');
+  const total = slides.length;
+  let cur = 0, autoTimer;
+
+  function goTo(n) {
+    cur = (n + total) % total;
+    track.style.transform = `translateX(-${cur * 100}%)`;
+    dots.forEach((d,i) => d.classList.toggle('active', i === cur));
+    counter.textContent = String(cur+1).padStart(2,'0') + ' / ' + String(total).padStart(2,'0');
+  }
+
+  document.getElementById('vcNext').addEventListener('click', () => { goTo(cur + 1); resetAuto(); });
+  document.getElementById('vcPrev').addEventListener('click', () => { goTo(cur - 1); resetAuto(); });
+  dots.forEach((d,i) => d.addEventListener('click', () => { goTo(i); resetAuto(); }));
+
+  // Keyboard
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { goTo(cur+1); resetAuto(); }
+    if (e.key === 'ArrowLeft')  { goTo(cur-1); resetAuto(); }
+  });
+
+  // Touch swipe
+  let tsX = 0;
+  track.addEventListener('touchstart', e => tsX = e.touches[0].clientX, {passive:true});
+  track.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - tsX;
+    if (Math.abs(dx) > 50) { goTo(dx < 0 ? cur+1 : cur-1); resetAuto(); }
+  });
+
+  function resetAuto() { clearInterval(autoTimer); autoTimer = setInterval(() => goTo(cur+1), 6000); }
+  resetAuto();
+})();
+
+// ── Portfolio Filter ────────────────────────────────────────
+(function() {
+  const btns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.cs-card[data-category]');
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      cards.forEach(card => {
+        if (filter === 'all' || card.dataset.category.includes(filter)) {
+          card.style.display = '';
+          card.style.opacity = '1';
+        } else {
+          card.style.opacity = '0';
+          setTimeout(() => { if (!card.dataset.category.includes(filter) && btn.dataset.filter === filter) card.style.display = 'none'; }, 300);
+        }
+      });
+    });
+  });
+})();
+
+// ── Lightbox ────────────────────────────────────────────────
+function openLightbox(url) {
+  const lb = document.getElementById('lightbox');
+  const frame = document.getElementById('lightboxFrame');
+  frame.src = url + '?autoplay=1';
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox(e) {
+  if (e && e.target !== document.getElementById('lightbox') && !e.target.classList.contains('lightbox-close')) return;
+  const lb = document.getElementById('lightbox');
+  const frame = document.getElementById('lightboxFrame');
+  lb.classList.remove('open');
+  frame.src = '';
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox({target:document.getElementById('lightbox')}); });
+</script>
+<script src="../js/creo.js"></script>
+<script src="../js/chatbot.js"></script>
+</body>
+</html>

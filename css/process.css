@@ -1,0 +1,25 @@
+/* ============================================================
+   PROCESS SECTION STYLES
+   ============================================================ */
+
+/* ── Process ──────────────────────────────────────────── */
+.process { background: var(--white); }
+.process-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(52px, 7vw, 96px); line-height: .88; margin-bottom: 72px; }
+.process-title em { color: var(--ember); font-style: normal; }
+.p-steps { display: grid; grid-template-columns: repeat(4, 1fr); }
+.p-step { padding: 40px 28px; border-right: 1px solid rgba(13,13,13,.07); transition: background var(--t); }
+.p-step:last-child { border-right: none; }
+.p-step:hover { background: rgba(212,82,26,.03); }
+.p-num { font-family: 'Bebas Neue', sans-serif; font-size: 80px; color: rgba(13,13,13,.06); line-height: 1; }
+.p-bar { width: 36px; height: 2px; background: var(--ember); margin: 10px 0 16px; }
+.p-name { font-family: 'DM Serif Display', serif; font-size: 22px; margin-bottom: 10px; }
+.p-desc { font-size: 13px; color: #666; line-height: 1.85; }
+
+/* ── Responsive ──────────────────────────────────────── */
+@media(max-width:992px) {
+  .p-steps { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width:575px) {
+  .p-steps { grid-template-columns: 1fr; }
+  .p-step { border-right: none; border-bottom: 1px solid rgba(13,13,13,.07); }
+}

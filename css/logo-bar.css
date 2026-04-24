@@ -1,0 +1,22 @@
+/* ============================================================
+   LOGO BAR STYLES
+   ============================================================ */
+
+/* ── Logo Bar ─────────────────────────────────────────── */
+.logo-bar { background: var(--white); padding: 48px 52px; border-bottom: 1px solid rgba(13,13,13,.05); }
+.logo-bar-label { text-align: center; font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--dust); margin-bottom: 32px; }
+.logo-bar-row { display: flex; justify-content: center; align-items: center; gap: 52px; flex-wrap: wrap; }
+.logo-bar-item {
+  font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: .1em;
+  color: rgba(13,13,13,.15); transition: color var(--t), opacity var(--t); user-select: none;
+}
+.logo-bar-item:hover { color: rgba(13,13,13,.45); }
+.logo-bar-item.logo-image {
+  font-family: inherit; font-size: inherit; letter-spacing: inherit;
+  height: 40px; width: auto; max-width: 120px;
+  object-fit: contain; opacity: 0.6;
+  transition: opacity var(--t), transform var(--t);
+}
+.logo-bar-item.logo-image:hover {
+  opacity: 1; transform: scale(1.05);
+}

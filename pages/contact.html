@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact — Creo Media</title>
+<meta name="description" content="Start your Creo Media brief. Tell us about your brand and get a custom proposal within 48 hours."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="../css/creo.css"/>
+<link rel="stylesheet" href="../css/contact.css"/>
+</head>
+<body>
+<div class="loader" id="loader"><div class="loader-brand">CREO<em>.</em></div><div class="loader-bar"><div class="loader-fill"></div></div><div class="loader-pct">Loading...</div></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">CREO<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="academy.html">Academy</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Start Your Brief →</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="academy.html">Academy</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-cta">Start Your Brief →</a>
+</div>
+
+<!-- CONTACT GRID -->
+<div style="padding-top:64px;">
+  <div class="contact-grid">
+
+    <!-- LEFT PANEL -->
+    <div class="contact-left">
+      <div class="cl-content">
+        <div class="cl-eyebrow">Let's Talk</div>
+        <h1 class="cl-title">START<br>YOUR <em>BRIEF</em></h1>
+        <p class="cl-sub">Tell us about your brand and goals. We'll review your brief and get back to you with a custom proposal within 48 hours — no fluff, no hard sell.</p>
+        <div class="cl-urgency">
+          <strong>⏰ Limited Availability</strong>
+          <span>We're currently accepting only 3 new clients this quarter to ensure dedicated attention and quality delivery for each partner.</span>
+        </div>
+        <div class="cl-trust" style="margin-top:48px;">
+          <div class="cl-trust-item">
+            <div class="cl-trust-icon">⚡</div>
+            <div class="cl-trust-text">
+              <strong>48-Hour Response</strong>
+              <span>We reply to every brief within 48 hours</span>
+            </div>
+          </div>
+          <div class="cl-trust-item">
+            <div class="cl-trust-icon">🎯</div>
+            <div class="cl-trust-text">
+              <strong>Custom Proposals Only</strong>
+              <span>No cookie-cutter packages — built for your brand</span>
+            </div>
+          </div>
+          <div class="cl-trust-item">
+            <div class="cl-trust-icon">🔒</div>
+            <div class="cl-trust-text">
+              <strong>No Obligation</strong>
+              <span>The brief is free. No pressure, ever.</span>
+            </div>
+          </div>
+          <div class="cl-trust-item">
+            <div class="cl-trust-icon">📍</div>
+            <div class="cl-trust-text">
+              <strong>Windhoek, Namibia</strong>
+              <span>Serving brands across Africa & globally</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cl-contact-info">
+        <a href="mailto:hello@ilovecreomedia.com" class="cl-contact-item">
+          <span>✉️</span> hello@ilovecreomedia.com
+        </a>
+        <a href="https://wa.me/264812442161" class="cl-contact-item" target="_blank">
+          <span>💬</span> +264 81 244 2161 (WhatsApp)
+        </a>
+        <a href="https://instagram.com/creomedia.na" class="cl-contact-item" target="_blank">
+          <span>📷</span> @creomedia.na
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL: MULTI-STEP FORM -->
+    <div class="contact-right" id="qualify">
+      <div class="qualify-header">
+        <h2>YOUR <em>BRIEF</em></h2>
+        <p>5 quick steps. Takes less than 3 minutes. Helps us give you the most relevant proposal possible.</p>
+      </div>
+
+      <!-- Progress -->
+      <div class="q-prog" id="qprog">
+        <div class="q-dot active" id="dot0"></div>
+        <div class="q-dot" id="dot1"></div>
+        <div class="q-dot" id="dot2"></div>
+        <div class="q-dot" id="dot3"></div>
+        <div class="q-dot" id="dot4"></div>
+      </div>
+
+      <!-- STEP 0: Business Type -->
+      <div class="q-step active" id="step0">
+        <div class="q-step-label">Step 1 of 5</div>
+        <div class="q-step-q">What best describes your business?</div>
+        <div class="q-choices">
+          <div class="q-choice single" data-s="0" data-v="Established Business" onclick="pick(this)">
+            <span class="q-icon">🏢</span>
+            <div class="q-text"><strong>Established Business</strong><span>Running for 2+ years, ready to scale</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="0" data-v="Startup / New Brand" onclick="pick(this)">
+            <span class="q-icon">🚀</span>
+            <div class="q-text"><strong>Startup / New Brand</strong><span>Building presence from scratch</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="0" data-v="Personal Brand" onclick="pick(this)">
+            <span class="q-icon">👤</span>
+            <div class="q-text"><strong>Personal Brand</strong><span>Building your individual authority</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="0" data-v="Corporate / Enterprise" onclick="pick(this)">
+            <span class="q-icon">🏛️</span>
+            <div class="q-text"><strong>Corporate / Enterprise</strong><span>Large organisation, multiple stakeholders</span></div>
+            <span class="q-check">✓</span>
+          </div>
+        </div>
+        <div class="q-nav">
+          <div></div>
+          <button class="q-next" id="n0" disabled onclick="go(1)">Next: Services →</button>
+        </div>
+      </div>
+
+      <!-- STEP 1: Services -->
+      <div class="q-step" id="step1">
+        <div class="q-step-label">Step 2 of 5</div>
+        <div class="q-step-q">Which services interest you?</div>
+        <div class="q-note">Select all that apply</div>
+        <div class="q-choices">
+          <div class="q-choice multi" data-v="Digital Management" onclick="toggleMulti(this)">
+            <span class="q-icon">⬡</span>
+            <div class="q-text"><strong>Digital Management</strong><span>Social media & website</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice multi" data-v="Content Creation" onclick="toggleMulti(this)">
+            <span class="q-icon">◈</span>
+            <div class="q-text"><strong>Content Creation</strong><span>Video, photo & design</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice multi" data-v="Podcasting" onclick="toggleMulti(this)">
+            <span class="q-icon">◎</span>
+            <div class="q-text"><strong>Podcasting</strong><span>Full podcast production</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice multi" data-v="Brand Strategy" onclick="toggleMulti(this)">
+            <span class="q-icon">◇</span>
+            <div class="q-text"><strong>Brand Strategy</strong><span>Positioning & messaging</span></div>
+            <span class="q-check">✓</span>
+          </div>
+        </div>
+        <div class="q-nav">
+          <button class="q-back" onclick="go(0)">← Back</button>
+          <button class="q-next" id="n1" disabled onclick="go(2)">Next: Goals →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Goals -->
+      <div class="q-step" id="step2">
+        <div class="q-step-label">Step 3 of 5</div>
+        <div class="q-step-q">What's your primary goal?</div>
+        <div class="q-choices c3">
+          <div class="q-choice single" data-s="2" data-v="Grow Brand Awareness" onclick="pick(this)">
+            <span class="q-icon">📢</span>
+            <div class="q-text"><strong>Grow Brand Awareness</strong><span>More eyeballs, more reach</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="2" data-v="Generate Leads & Sales" onclick="pick(this)">
+            <span class="q-icon">💰</span>
+            <div class="q-text"><strong>Generate Leads & Sales</strong><span>Content that converts</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="2" data-v="Build Authority" onclick="pick(this)">
+            <span class="q-icon">🏆</span>
+            <div class="q-text"><strong>Build Authority</strong><span>Become the go-to voice</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="2" data-v="Launch or Rebrand" onclick="pick(this)">
+            <span class="q-icon">🚀</span>
+            <div class="q-text"><strong>Launch or Rebrand</strong><span>New brand, new direction</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="2" data-v="Retain & Grow Clients" onclick="pick(this)">
+            <span class="q-icon">🤝</span>
+            <div class="q-text"><strong>Retain & Grow Clients</strong><span>Deepen existing relationships</span></div>
+            <span class="q-check">✓</span>
+          </div>
+          <div class="q-choice single" data-s="2" data-v="Not Sure Yet" onclick="pick(this)">
+            <span class="q-icon">💡</span>
+            <div class="q-text"><strong>Not Sure Yet</strong><span>Let's figure it out together</span></div>
+            <span class="q-check">✓</span>
+          </div>
+        </div>
+        <div class="q-nav">
+          <button class="q-back" onclick="go(1)">← Back</button>
+          <button class="q-next" id="n2" disabled onclick="go(3)">Next: Budget →</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Budget -->
+      <div class="q-step" id="step3">
+        <div class="q-step-label">Step 4 of 5</div>
+        <div class="q-step-q">What's your monthly marketing budget?</div>
+        <div class="q-budget">
+          <div class="q-budget-item" data-v="Under N$5K" data-score="1" onclick="pickBudget(this)">
+            <strong>Under N$5K</strong>
+            <span>Getting started</span>
+          </div>
+          <div class="q-budget-item" data-v="N$5K–N$15K" data-score="2" onclick="pickBudget(this)">
+            <strong>N$5K–15K</strong>
+            <span>Growing brands</span>
+          </div>
+          <div class="q-budget-item" data-v="N$15K–N$40K" data-score="4" onclick="pickBudget(this)">
+            <strong>N$15K–40K</strong>
+            <span>Serious investment</span>
+          </div>
+          <div class="q-budget-item" data-v="N$40K+" data-score="6" onclick="pickBudget(this)">
+            <strong>N$40K+</strong>
+            <span>Full ecosystem</span>
+          </div>
+        </div>
+        <div class="q-nav">
+          <button class="q-back" onclick="go(2)">← Back</button>
+          <button class="q-next" id="n3" disabled onclick="go(4)">Next: Your Details →</button>
+        </div>
+      </div>
+
+      <!-- STEP 4: Contact Details -->
+      <div class="q-step" id="step4">
+        <div class="q-step-label">Step 5 of 5</div>
+        <div class="q-step-q">Last step — tell us who you are</div>
+        <div class="q-field-grid">
+          <div class="q-field">
+            <label class="q-label">First Name *</label>
+            <input class="q-input" type="text" id="fn" placeholder="Your first name" oninput="chkContact()"/>
+          </div>
+          <div class="q-field">
+            <label class="q-label">Brand / Company</label>
+            <input class="q-input" type="text" id="fbrand" placeholder="Your brand name"/>
+          </div>
+          <div class="q-field full">
+            <label class="q-label">Email Address *</label>
+            <input class="q-input" type="email" id="femail" placeholder="your@email.com" oninput="chkContact()"/>
+          </div>
+          <div class="q-field">
+            <label class="q-label">WhatsApp Number</label>
+            <input class="q-input" type="tel" id="fphone" placeholder="+264 81 ..."/>
+          </div>
+          <div class="q-field">
+            <label class="q-label">Timeline *</label>
+            <select class="q-select q-input" id="ftimeline" onchange="chkContact()">
+              <option value="">Select timeline...</option>
+              <option value="ASAP">ASAP — I need this now</option>
+              <option value="1-3 months">1–3 months</option>
+              <option value="3-6 months">3–6 months</option>
+              <option value="Just exploring">Just exploring</option>
+            </select>
+          </div>
+          <div class="q-field">
+            <label class="q-label">How did you find us?</label>
+            <select class="q-select q-input" id="fsource">
+              <option value="">Select one...</option>
+              <option>Instagram</option>
+              <option>TikTok</option>
+              <option>YouTube</option>
+              <option>Referral</option>
+              <option>Google Search</option>
+              <option>LinkedIn</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="q-field full">
+            <label class="q-label">Anything else? (optional)</label>
+            <textarea class="q-input q-textarea" id="fnotes" placeholder="Tell us anything specific about your brand, what you've tried before, or what you're hoping to achieve..."></textarea>
+          </div>
+        </div>
+        <div class="q-nav">
+          <button class="q-back" onclick="go(3)">← Back</button>
+          <button class="q-next" id="n4" disabled onclick="submitQualify()">Submit My Brief →</button>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="q-result" id="r-hot">
+        <span class="result-icon">🔥</span>
+        <div class="result-badge badge-hot">Priority Lead</div>
+        <div class="result-title">YOU'RE A<br><em>PERFECT FIT</em></div>
+        <p class="result-desc">Based on your brief, we think this could be a great partnership. Expect a call or WhatsApp from our team within 24 hours — we move fast on the right leads.</p>
+        <div class="result-btns">
+          <a href="https://wa.me/264812442161" class="btn-ember" target="_blank">Chat on WhatsApp →</a>
+          <a href="portfolio.html" class="btn-outline">View Our Work</a>
+        </div>
+        <div class="result-summary" id="rs-hot"></div>
+      </div>
+
+      <div class="q-result" id="r-warm">
+        <span class="result-icon">✨</span>
+        <div class="result-badge badge-warm">Great Fit</div>
+        <div class="result-title">LET'S BUILD<br><em>SOMETHING</em></div>
+        <p class="result-desc">Your brief looks strong. We'll review it and send you a tailored proposal within 48 hours. Keep an eye on your inbox!</p>
+        <div class="result-btns">
+          <a href="https://wa.me/264812442161" class="btn-ember" target="_blank">Chat on WhatsApp →</a>
+          <a href="portfolio.html" class="btn-outline">View Our Work</a>
+        </div>
+        <div class="result-summary" id="rs-warm"></div>
+      </div>
+
+      <div class="q-result" id="r-nurture">
+        <span class="result-icon">🌱</span>
+        <div class="result-badge badge-nurture">In Review</div>
+        <div class="result-title">THANKS FOR<br><em>REACHING OUT</em></div>
+        <p class="result-desc">We've received your brief. While we review, explore our free Academy resources — they'll help you get the most out of any content investment.</p>
+        <div class="result-btns">
+          <a href="academy.html" class="btn-ember">Explore Academy →</a>
+          <a href="portfolio.html" class="btn-outline">View Our Work</a>
+        </div>
+        <div class="result-summary" id="rs-nurture"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- DIRECT CONTACT -->
+<section class="direct-contact">
+  <div class="section-label reveal">Other Ways to Reach Us</div>
+  <h2 class="section-title reveal">GET IN <em>TOUCH</em></h2>
+  <div class="dc-grid">
+    <a href="https://wa.me/264812442161" class="dc-card reveal" target="_blank">
+      <div class="dc-icon">💬</div>
+      <h3>WhatsApp</h3>
+      <p>The fastest way to reach us. Message us directly for quick questions or to book a call.</p>
+      <div class="dc-link">+264 81 244 2161 →</div>
+    </a>
+    <a href="mailto:hello@ilovecreomedia.com" class="dc-card reveal reveal-delay-1">
+      <div class="dc-icon">✉️</div>
+      <h3>Email</h3>
+      <p>Send us a detailed message. We reply to every email within one business day, guaranteed.</p>
+      <div class="dc-link">hello@ilovecreomedia.com →</div>
+    </a>
+    <a href="https://instagram.com/creomedia.na" class="dc-card reveal reveal-delay-2" target="_blank">
+      <div class="dc-icon">📷</div>
+      <h3>Instagram</h3>
+      <p>Slide into our DMs on Instagram. We're active daily and respond to every message.</p>
+      <div class="dc-link">@creomedia.na →</div>
+    </a>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="map-section">
+  <div class="map-inner">
+    <img class="map-img reveal" src="https://images.unsplash.com/photo-1565372195458-9de0b320ef04?w=800&q=80&auto=format" alt="Windhoek Namibia"/>
+    <div class="map-content reveal reveal-delay-2">
+      <div class="section-label" style="color:rgba(255,255,255,.3)">Where We Are</div>
+      <h2>BASED IN<br><em>WINDHOEK</em></h2>
+      <p>We're proudly based in Windhoek, Namibia — but we work with brands across Africa and globally. Remote or in-person, we make it work.</p>
+      <div class="map-details">
+        <div class="map-detail">
+          <span class="map-detail-icon">📍</span>
+          <div><strong>Headquarters</strong>Windhoek, Namibia</div>
+        </div>
+        <div class="map-detail">
+          <span class="map-detail-icon">🌍</span>
+          <div><strong>Service Area</strong>Namibia, Southern Africa, International</div>
+        </div>
+        <div class="map-detail">
+          <span class="map-detail-icon">🕐</span>
+          <div><strong>Business Hours</strong>Mon–Fri, 8am–6pm WAT (UTC+2)</div>
+        </div>
+        <div class="map-detail">
+          <span class="map-detail-icon">⚡</span>
+          <div><strong>Response Time</strong>Within 48 hours on all briefs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FAQ -->
+<section class="contact-faq">
+  <div class="section-label reveal">Common Questions</div>
+  <h2 class="section-title reveal">BEFORE YOU <em>REACH OUT</em></h2>
+  <div class="faq-list reveal">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>How quickly will you get back to me?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>We respond to all briefs within 48 hours — often much faster. If it's urgent, WhatsApp us directly at +264 81 244 2161 for a same-day response.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Is there a minimum contract or commitment?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Our retainer services (digital management, ongoing content) typically start with a 3-month commitment. One-off projects like video shoots and photography have no minimum term.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>Do you work with brands outside Namibia?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Absolutely. While we're based in Windhoek, we work with clients across Southern Africa and internationally. Production work can be done on-location or managed remotely depending on the project.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>What happens after I submit my brief?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Our team reviews your brief and prepares a tailored proposal within 48 hours. We'll then schedule a discovery call to align on goals, timeline, and approach before any commitment is made.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)"><span>How do you price your services?</span><span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Pricing is customised based on scope, frequency, and specific deliverables. We don't do one-size-fits-all packages — every proposal is built around what your brand actually needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-logo">CREO<em>.</em></div>
+      <p class="footer-brand">Namibia's creative content partner. Born in Windhoek. Built for Africa.</p>
+      <div class="footer-socials">
+        <a href="https://instagram.com/creomedia.na" class="footer-social" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com/@morethanlogic" class="footer-social" target="_blank" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="https://tiktok.com/@creomedia.na" class="footer-social" target="_blank" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/264812442161" class="footer-social" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul>
+      <li><a href="services.html#digital">Digital Management</a></li>
+      <li><a href="services.html#content">Content Creation</a></li>
+      <li><a href="services.html#podcasting">Podcasting</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="academy.html">Academy</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:hello@ilovecreomedia.com">hello@ilovecreomedia.com</a></li>
+      <li><a href="https://wa.me/264812442161">+264 81 244 2161</a></li>
+      <li><a href="#">Windhoek, Namibia</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Creo Media. All rights reserved.</div>
+    <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/264812442161" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<a href="#" class="back-top" id="backTop">↑</a>
+<div class="cookie-bar" id="cookieBar">
+  <p>We use cookies. <a href="#">Learn more</a></p>
+  <div class="cookie-btns">
+    <button class="cookie-accept" onclick="acceptCookies()">Accept</button>
+    <button class="cookie-dismiss" onclick="dismissCookies()">Dismiss</button>
+  </div>
+</div>
+
+<script src="../js/creo.js"></script>
+<script src="../js/chatbot.js"></script>
+<script>
+// Lead qualification form
+const A = { biz:'', services:[], goal:'', budget:'', budgetScore:0, name:'', brand:'', email:'', phone:'', timeline:'', source:'', notes:'' };
+let cur_step = 0;
+
+function go(to) {
+  document.getElementById('step'+cur_step).classList.remove('active');
+  document.getElementById('step'+to).classList.add('active');
+  cur_step = to;
+  updateDots(to);
+  document.getElementById('qualify').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function updateDots(s) {
+  for (let i=0;i<5;i++){
+    const d=document.getElementById('dot'+i);
+    d.className='q-dot';
+    if(i<s) d.classList.add('done');
+    else if(i===s) d.classList.add('active');
+  }
+}
+
+function pick(el) {
+  const s=el.dataset.s;
+  document.querySelectorAll('.q-choice.single[data-s="'+s+'"]').forEach(c=>c.classList.remove('selected'));
+  el.classList.add('selected');
+  if(s==='0') A.biz=el.dataset.v;
+  if(s==='2') A.goal=el.dataset.v;
+  const nxtId=s==='0'?'n0':s==='2'?'n2':null;
+  if(nxtId) document.getElementById(nxtId).disabled=false;
+}
+
+function toggleMulti(el) {
+  el.classList.toggle('selected');
+  A.services=[...document.querySelectorAll('.q-choice.multi.selected')].map(c=>c.dataset.v);
+  document.getElementById('n1').disabled=A.services.length===0;
+}
+
+function pickBudget(el) {
+  document.querySelectorAll('.q-budget-item').forEach(b=>b.classList.remove('selected'));
+  el.classList.add('selected');
+  A.budget=el.dataset.v;
+  A.budgetScore=parseInt(el.dataset.score);
+  document.getElementById('n3').disabled=false;
+}
+
+function chkContact() {
+  const name=document.getElementById('fn').value.trim();
+  const email=document.getElementById('femail').value.trim();
+  const timeline=document.getElementById('ftimeline').value;
+  const emailValid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  document.getElementById('n4').disabled=!(name&&email&&emailValid&&timeline);
+}
+
+function submitQualify() {
+  A.name=document.getElementById('fn').value.trim();
+  A.brand=document.getElementById('fbrand').value.trim();
+  A.email=document.getElementById('femail').value.trim();
+  A.phone=document.getElementById('fphone').value.trim();
+  A.timeline=document.getElementById('ftimeline').value;
+  A.source=document.getElementById('fsource').value;
+  A.notes=document.getElementById('fnotes').value.trim();
+
+  document.getElementById('step4').classList.remove('active');
+  document.getElementById('qprog').style.display='none';
+
+  let score=A.budgetScore;
+  if(A.timeline==='ASAP') score+=2;
+  if(A.timeline==='1-3 months') score+=1;
+  if(A.services.length>=2) score+=1;
+  if(['Generate Leads & Sales','Launch or Rebrand'].includes(A.goal)) score+=1;
+
+  const tier=score>=6?'hot':score>=3?'warm':'nurture';
+
+  const summaryHTML='<div class="rs-title">Your Brief Summary</div><div class="rs-grid">'+
+    '<div><div class="rs-label">Business Type</div><div class="rs-val">'+(A.biz||'—')+'</div></div>'+
+    '<div><div class="rs-label">Services</div><div class="rs-val">'+(A.services.join(', ')||'—')+'</div></div>'+
+    '<div><div class="rs-label">Goal</div><div class="rs-val">'+(A.goal||'—')+'</div></div>'+
+    '<div><div class="rs-label">Budget</div><div class="rs-val">'+(A.budget||'—')+'</div></div>'+
+    '<div><div class="rs-label">Timeline</div><div class="rs-val">'+A.timeline+'</div></div>'+
+    '<div><div class="rs-label">Contact</div><div class="rs-val">'+A.name+(A.brand?' · '+A.brand:'')+'</div></div>'+
+    '</div>';
+
+  ['hot','warm','nurture'].forEach(id=>document.getElementById('rs-'+id).innerHTML=summaryHTML);
+  const resultEl=document.getElementById('r-'+tier);
+  resultEl.classList.add('show');
+  setTimeout(()=>resultEl.scrollIntoView({behavior:'smooth',block:'center'}),200);
+
+  console.log('LEAD QUALIFIED:',JSON.stringify({...A,tier,score,timestamp:new Date().toISOString()},null,2));
+}
+
+function toggleFaq(el) {
+  const allQ=document.querySelectorAll('.faq-q');
+  const allA=document.querySelectorAll('.faq-a');
+  const isOpen=el.classList.contains('open');
+  allQ.forEach(q=>q.classList.remove('open'));
+  allA.forEach(a=>a.classList.remove('open'));
+  if(!isOpen){ el.classList.add('open'); el.nextElementSibling.classList.add('open'); }
+}
+</script>
+</body>
+</html>

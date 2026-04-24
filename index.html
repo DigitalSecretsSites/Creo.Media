@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Creo Media — Namibia's Creative Content Partner</title>
+<meta name="description" content="Creo Media is Namibia's creative content agency. Digital management, content creation, and podcasting built around your brand's growth."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="css/creo.css"/>
+<link rel="stylesheet" href="css/hero.css"/>
+<link rel="stylesheet" href="css/logo-bar.css"/>
+<link rel="stylesheet" href="css/icp.css"/>
+<link rel="stylesheet" href="css/about-section.css"/>
+<link rel="stylesheet" href="css/services.css"/>
+<link rel="stylesheet" href="css/portfolio.css"/>
+<link rel="stylesheet" href="css/process.css"/>
+<link rel="stylesheet" href="css/testimonials.css"/>
+<link rel="stylesheet" href="css/cta.css"/>
+<link rel="stylesheet" href="css/chatbot.css"/>
+<link rel="icon" type="image/jpeg" href="assets/Creo,Logo.jpg"/>
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-brand">CREO<em>.</em></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+  <div class="loader-pct">Loading...</div>
+</div>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- AI Chatbot -->
+<div class="chatbot-widget" id="chatbotWidget">
+  <div class="chatbot-toggle" id="chatbotToggle">
+    <span>💬</span>
+  </div>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-title">Ask Creo AI</div>
+      <div class="chatbot-close" id="chatbotClose">×</div>
+    </div>
+    <div class="chatbot-messages" id="chatbotMessages">
+      <div class="chatbot-message bot">
+        <div class="message-content">Hi! I'm Creo's AI assistant. Ask me about our services, pricing, or how we can help your brand grow!</div>
+      </div>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatbotInput" placeholder="Type your question..." />
+      <button id="chatbotSend">Send</button>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">CREO<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="pages/about.html">About</a></li>
+    <li><a href="pages/services.html">Services</a></li>
+    <li><a href="pages/portfolio.html">Portfolio</a></li>
+    <li><a href="pages/academy.html">Academy</a></li>
+    <li><a href="pages/contact.html">Contact</a></li>
+  </ul>
+  <a href="pages/contact.html" class="nav-cta">Start Your Brief →</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="pages/about.html">About</a>
+  <a href="pages/services.html">Services</a>
+  <a href="pages/portfolio.html">Portfolio</a>
+  <a href="pages/academy.html">Academy</a>
+  <a href="pages/contact.html">Contact</a>
+  <a href="pages/contact.html" class="nav-cta">Start Your Brief →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" style="padding:0;" id="home">
+  <div class="hero-single">
+    <div class="hero-eyebrow">Windhoek, Namibia — Est. 2021 • <span style="color:var(--ember);">3 client capacity this quarter</span></div>
+    <h1 class="hero-title">
+      10M+<br>
+      <span class="accent">VIEWS GENERATED</span><br>
+      FOR NAMIBIAN BRANDS
+    </h1>
+    <div class="hero-trust-immediate">
+      <div class="hero-trust-item"><strong>10M+</strong>Views Generated</div>
+      <div class="hero-trust-item"><strong>100K+</strong>Followers Grown</div>
+      <div class="hero-trust-item"><strong>100+</strong>Brands Elevated</div>
+    </div>
+    <p class="hero-sub">We don't just create content. We create results that move the needle. From zero social presence to industry dominance — that's the Creo difference.</p>
+    <div class="hero-cta">
+      <a href="pages/contact.html" class="btn-ember">Start Your Brief →</a>
+      <a href="#" onclick="showShowreel()" class="btn-ghost">Watch Our Showreel</a>
+    </div>
+    <div class="hero-pricing">
+      <span style="font-size:12px;color:var(--dust);letter-spacing:.1em;">Starting from N$8,500/month</span>
+    </div>
+    <div class="scroll-cue"><span class="scroll-line"></span>Scroll</div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Digital Management</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Content Creation</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Brand Strategy</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Podcasting</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Videography</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Photography</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Social Media</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Digital Management</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Content Creation</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Brand Strategy</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Podcasting</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Videography</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Photography</span><span class="ticker-item ticker-sep">✦</span>
+    <span class="ticker-item">Social Media</span><span class="ticker-item ticker-sep">✦</span>
+  </div>
+</div>
+
+<!-- LOGO BAR -->
+<div class="logo-bar">
+  <div class="logo-bar-label">Trusted by Namibia's leading brands</div>
+  <div class="logo-bar-row">
+    <img src="assets/WNR Logo.avif" alt="WR Planthire" class="logo-bar-item logo-image" />
+    <img src="assets/NIFA LOGO BLACK.avif" alt="Nifa Academy" class="logo-bar-item logo-image" />
+    <img src="assets/FNB_logo.svg" alt="FNB Namibia" class="logo-bar-item logo-image" />
+    <img src="assets/mtc logo.png" alt="MTC Namibia" class="logo-bar-item logo-image" />
+    <span class="logo-bar-item">Your Brand Next</span>
+  </div>
+</div>
+
+<!-- IS THIS YOU? -->
+<section class="icp">
+  <div class="icp-header">
+    <div class="icp-header-content">
+      <div class="section-label reveal">Who We Work With</div>
+      <h2 class="icp-title reveal">IS THIS<br><em>YOU?</em></h2>
+      <p class="icp-intro reveal">We partner with brands that are serious about growth — not just impressions. If any of these sound like you, we should talk.</p>
+    </div>
+    <div class="icp-header-visual reveal">
+      <div class="icp-pattern"></div>
+    </div>
+  </div>
+  
+  <div class="icp-grid">
+    <div class="icp-card reveal" data-type="established">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                <line x="9" y="9" x2="15" y2="9"/>
+                <line x="9" y="15" x2="15" y2="15"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">01</div>
+          <h3>Established Business</h3>
+          <p>You've built something real, but your online presence doesn't reflect it. You're ready to invest in content that matches your quality.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Quality-focused</span>
+            <span class="trait">Investment-ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="icp-card reveal reveal-delay-1" data-type="startup">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c0-.825.675-1.5 1.5-1.5h15c.825 0 1.5.675 1.5 1.5v9c0 .825-.675 1.5-1.5 1.5h-15c-.825 0-1.5-.675-1.5-1.5v-9z"/>
+                <path d="M12 2l3.09 6.26L22 9.27l-6.91 1.01L12 22l-3.09-5.72L2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">02</div>
+          <h3>Scaling Startup</h3>
+          <p>You need brand visibility fast — consistent content, a defined voice, and digital presence that attracts the right investors and clients.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Growth-driven</span>
+            <span class="trait">Investor-ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="icp-card featured reveal reveal-delay-2" data-type="leader">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper featured">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3H12z"/>
+                <path d="M12 14v7"/>
+                <path d="M16 14h3"/>
+                <path d="M8 14h3"/>
+                <path d="M9 18h6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg featured"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">03</div>
+          <h3>Thought Leader</h3>
+          <p>You have knowledge and authority to share. We help you build an audience and monetise your expertise through podcasting and content.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Expertise-driven</span>
+            <span class="trait">Audience-builder</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="icp-card reveal reveal-delay-3" data-type="market">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0 5H18"/>
+                <path d="M3.5 9a2.5 2.5 0 0 1 5v3a2.5 2.5 0 0 1-5v-3z"/>
+                <path d="M20.5 9a2.5 2.5 0 0 0 5v3a2.5 2.5 0 0 0 5v-3z"/>
+                <path d="M5 19h14"/>
+                <circle cx="8" cy="21" r="1"/>
+                <circle cx="16" cy="21" r="1"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">04</div>
+          <h3>Market Leader</h3>
+          <p>You're number one in your category. We help you stay there — with premium content that defends and extends your competitive position.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Dominant</span>
+            <span class="trait">Premium-focused</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="icp-card reveal reveal-delay-4" data-type="african">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x="2" y="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10a15.3 15.3 0 0 1-4 10"/>
+                <path d="M2 12h1"/>
+                <path d="M21 12h1"/>
+                <path d="M12 2v1"/>
+                <path d="M12 21v1"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">05</div>
+          <h3>Pan-African Brand</h3>
+          <p>You operate in Namibia but have regional ambitions. We create content with global production quality rooted in African authenticity.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Regional</span>
+            <span class="trait">Authentic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="icp-card reveal reveal-delay-5" data-type="creator">
+      <div class="icp-card-inner">
+        <div class="icp-card-visual">
+          <div class="icp-icon-wrapper">
+            <div class="icp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v6"/>
+                <path d="M12 18v2"/>
+                <path d="M4.93 4.93l1.41 1.41"/>
+                <path d="M17.66 17.66l1.41 1.41"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="icp-card-bg"></div>
+        </div>
+        <div class="icp-card-content">
+          <div class="icp-card-number">06</div>
+          <h3>New Category Creator</h3>
+          <p>You're doing something Namibia hasn't seen before. We help you build the narrative and audience that makes you the category king.</p>
+          <div class="icp-card-traits">
+            <span class="trait">Innovative</span>
+            <span class="trait">First-mover</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="svc-top">
+    <div>
+      <div class="section-label reveal" style="color:rgba(255,255,255,.4)">What We Do</div>
+      <h2 class="svc-title reveal">WHAT<br>WE <em>DO</em></h2>
+    </div>
+    <p class="svc-intro reveal">Three core service areas built to work standalone or together as a full creative ecosystem for your brand.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <div class="svc-num">01 — DIGITAL MANAGEMENT</div>
+      <span class="svc-icon">⬡</span>
+      <div class="svc-name">Digital Management</div>
+      <div class="svc-subtitle">Social Media & Websites</div>
+      <p class="svc-desc">We run your digital presence end-to-end — strategy, content calendars, community management, analytics, and website updates. You focus on business; we keep your brand alive and growing online.</p>
+      <div class="svc-result"><strong>Avg. result:</strong> 3× engagement growth in 90 days</div>
+      <div class="svc-pills">
+        <span class="pill">Social Strategy</span>
+        <span class="pill">Community Mgmt</span>
+        <span class="pill">Analytics</span>
+        <span class="pill">Website Mgmt</span>
+        <span class="pill">Paid Ads</span>
+      </div>
+      <a href="pages/services.html#digital" class="svc-link">Learn More →</a>
+    </div>
+    <div class="svc-card reveal reveal-delay-1">
+      <div class="svc-num">02 — CONTENT CREATION</div>
+      <span class="svc-icon">◈</span>
+      <div class="svc-name">Content Creation</div>
+      <div class="svc-subtitle">Videography, Photography & Design</div>
+      <p class="svc-desc">We produce the visuals that make your brand impossible to ignore. From brand films and product photography to graphic design and motion content — crafted to stop the scroll.</p>
+      <div class="svc-result"><strong>Avg. result:</strong> 2.5× increase in content-driven leads</div>
+      <div class="svc-pills">
+        <span class="pill">Brand Videography</span>
+        <span class="pill">Photography</span>
+        <span class="pill">Reels & Shorts</span>
+        <span class="pill">Graphic Design</span>
+        <span class="pill">Motion Content</span>
+      </div>
+      <a href="pages/services.html#content" class="svc-link">Learn More →</a>
+    </div>
+    <div class="svc-card svc-span reveal reveal-delay-2">
+      <div class="svc-num">03 — PODCASTING</div>
+      <span class="svc-icon">◎</span>
+      <div class="svc-name">Full-Service Podcasting</div>
+      <div class="svc-subtitle">Concept · Production · Distribution</div>
+      <p class="svc-desc">Podcasts are the deepest brand connection tool available today. We handle everything — concept development, recording, editing, distribution, artwork, and promotion — so your voice reaches the right ears, consistently.</p>
+      <div class="svc-result"><strong>Avg. result:</strong> Podcast launch to 1,000 listeners in 60 days</div>
+      <div class="svc-pills">
+        <span class="pill">Concept & Format</span>
+        <span class="pill">Recording & Editing</span>
+        <span class="pill">Distribution</span>
+        <span class="pill">Show Artwork</span>
+        <span class="pill">Episode Promotion</span>
+        <span class="pill">Audiogram Clips</span>
+      </div>
+      <a href="pages/services.html#podcasting" class="svc-link">Learn More →</a>
+    </div>
+    <div class="svc-coming reveal">
+      <div class="svc-coming-badge">Coming Soon</div>
+      <div>
+        <h3>Creo Events</h3>
+        <p>A dedicated event management arm is in the works. Corporate events, brand activations, and immersive experiences — the Creo way.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="section-label reveal">How It Works</div>
+  <h2 class="process-title reveal">THE <em>PROCESS</em></h2>
+  <div class="p-steps">
+    <div class="p-step reveal">
+      <div class="p-num">01</div>
+      <div class="p-bar"></div>
+      <div class="p-name">Discover</div>
+      <p class="p-desc">Deep dive into your brand, audience, and goals before anything is created.</p>
+    </div>
+    <div class="p-step reveal reveal-delay-1">
+      <div class="p-num">02</div>
+      <div class="p-bar"></div>
+      <div class="p-name">Strategise</div>
+      <p class="p-desc">We build a custom plan tied to real business outcomes — not vanity metrics.</p>
+    </div>
+    <div class="p-step reveal reveal-delay-2">
+      <div class="p-num">03</div>
+      <div class="p-bar"></div>
+      <div class="p-name">Create</div>
+      <p class="p-desc">Our team executes with precision — video, photo, copy, design, or audio.</p>
+    </div>
+    <div class="p-step reveal reveal-delay-3">
+      <div class="p-num">04</div>
+      <div class="p-bar"></div>
+      <div class="p-name">Grow</div>
+      <p class="p-desc">We publish, distribute, track, and optimise — turning content into compounding growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-label reveal">What They Say</div>
+  <h2 class="test-title reveal">CLIENT<br><em>VOICES</em></h2>
+  <div class="t-grid">
+    <div class="t-card dark reveal">
+      <div class="t-stars">★★★★★</div>
+      <span class="t-mark">"</span>
+      <p class="t-quote">Creo Media delivered German-level quality. The content they've built for us positions WR Planthire exactly where we want to be — at the top.</p>
+      <div class="t-name">Alex Wirtz</div>
+      <div class="t-role">Co-Owner · WR Planthire</div>
+      <div class="t-result">10M+ views generated for the brand</div>
+    </div>
+    <div class="t-card reveal reveal-delay-1">
+      <div class="t-stars">★★★★★</div>
+      <span class="t-mark">"</span>
+      <p class="t-quote">They understand that content has to be strategic, not just beautiful. Since working with Creo, our audience engagement has completely transformed.</p>
+      <div class="t-name">Founding Client</div>
+      <div class="t-role">CEO · Financial Services</div>
+      <div class="t-result">3× engagement growth in 90 days</div>
+    </div>
+    <div class="t-card reveal reveal-delay-2">
+      <div class="t-stars">★★★★★</div>
+      <span class="t-mark">"</span>
+      <p class="t-quote">The team is professional, creative, and genuinely cares about your brand's success. Working with Creo feels like having an in-house creative department.</p>
+      <div class="t-name">Happy Client</div>
+      <div class="t-role">Founder · Namibian Startup</div>
+      <div class="t-result">Podcast launched to 1,000+ listeners</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-left reveal">
+    <div class="cta-strip-eyebrow">Ready to grow?</div>
+    <div class="cta-strip-title">LET'S BUILD<br>SOMETHING<br>LEGENDARY</div>
+    <p class="cta-strip-sub">No fluff. No vanity metrics. Just a focused conversation about your brand and how we can make it unmissable.</p>
+  </div>
+  <a href="pages/contact.html" class="btn-white-inv reveal">Start Your Brief →</a>
+</div>
+
+<!-- NAMIBIAN DUNES SECTION -->
+<div class="namibian-dunes">
+  <div class="dunes-image" style="background-image: url('assets/dune.avif');"></div>
+  <div class="dunes-overlay">
+    <div class="dunes-content">
+      <div class="dunes-eyebrow">Proudly Namibian</div>
+      <h2 class="dunes-title">BORN IN WINDHOEK.<br>BUILT FOR AFRICA.</h2>
+      <p class="dunes-sub">From the red dunes of Sossusvlei to the bustling streets of Windhoek, we carry the spirit of Namibia in every story we tell.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-logo">CREO<em>.</em></div>
+      <p class="footer-brand">Namibia's creative content partner — digital management, content creation, and podcasting built around your brand's growth. Born in Windhoek. Built for Africa.</p>
+      <div class="footer-socials">
+        <a href="https://instagram.com/creomedia.na" class="footer-social" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com/@morethanlogic" class="footer-social" target="_blank" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="https://tiktok.com/@creomedia.na" class="footer-social" target="_blank" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/264812442161" class="footer-social" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="pages/services.html#digital">Digital Management</a></li>
+        <li><a href="pages/services.html#content">Content Creation</a></li>
+        <li><a href="pages/services.html#podcasting">Podcasting</a></li>
+        <li><a href="pages/services.html#events">Events (Soon)</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="pages/about.html">About Us</a></li>
+        <li><a href="pages/portfolio.html">Portfolio</a></li>
+        <li><a href="pages/academy.html">Academy</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:hello@ilovecreomedia.com">hello@ilovecreomedia.com</a></li>
+        <li><a href="https://wa.me/264812442161">+264 81 244 2161</a></li>
+        <li><a href="#">Windhoek, Namibia</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Creo Media. All rights reserved. Proudly Namibian.</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/264812442161" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<a href="#" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+<!-- Cookie Bar -->
+<div class="cookie-bar" id="cookieBar">
+  <p>We use cookies to improve your experience. <a href="#">Learn more</a></p>
+  <div class="cookie-btns">
+    <button class="cookie-accept" onclick="acceptCookies()">Accept</button>
+    <button class="cookie-dismiss" onclick="dismissCookies()">Dismiss</button>
+  </div>
+</div>
+
+<script src="js/creo.js"></script>
+<script src="js/showreel.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

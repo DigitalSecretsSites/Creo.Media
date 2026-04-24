@@ -1,0 +1,53 @@
+/* ============================================================
+   SERVICES SECTION STYLES
+   ============================================================ */
+
+/* ── Services ─────────────────────────────────────────── */
+.services { background: var(--ink); color: var(--white); }
+.svc-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 68px; gap: 40px; }
+.svc-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(52px, 7vw, 96px); line-height: .88; }
+.svc-title em { color: var(--ember); font-style: normal; }
+.svc-intro { max-width: 360px; font-size: 14px; font-weight: 300; color: var(--dust); line-height: 1.95; }
+.svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.svc-card {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07);
+  padding: 44px 36px;
+  transition: background var(--t), border-color var(--t), transform var(--t);
+  position: relative; overflow: hidden;
+}
+.svc-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0;
+  height: 2px; background: var(--ember);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .5s var(--ease);
+}
+.svc-card:hover { background: rgba(255,255,255,.06); border-color: rgba(212,82,26,.25); transform: translateY(-5px); }
+.svc-card:hover::before { transform: scaleX(1); }
+.svc-num { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: .3em; color: var(--ember); margin-bottom: 20px; }
+.svc-icon { font-size: 36px; display: block; margin-bottom: 20px; filter: grayscale(0); }
+.svc-name { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--white); margin-bottom: 6px; }
+.svc-subtitle { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ember); margin-bottom: 18px; }
+.svc-desc { font-size: 13px; font-weight: 300; color: var(--dust); line-height: 1.95; }
+.svc-result { margin-top: 20px; padding: 14px 18px; background: rgba(212,82,26,.07); border-left: 2px solid var(--ember); font-size: 12px; color: rgba(255,255,255,.65); }
+.svc-result strong { color: var(--ember); }
+.svc-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.pill { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border: 1px solid rgba(255,255,255,.07); color: rgba(255,255,255,.28); transition: border-color var(--t), color var(--t); }
+.svc-card:hover .pill { border-color: rgba(212,82,26,.28); color: var(--dust); }
+.svc-span { grid-column: 1/-1; }
+.svc-coming {
+  background: rgba(212,82,26,.04); border: 1px dashed rgba(212,82,26,.22);
+  padding: 32px 40px; display: flex; align-items: center; gap: 36px;
+  grid-column: 1/-1;
+}
+.svc-coming-badge { font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: .22em; color: var(--ember); border: 1px solid var(--ember); padding: 8px 18px; white-space: nowrap; flex-shrink: 0; }
+.svc-coming h3 { font-family: 'DM Serif Display', serif; font-size: 24px; color: var(--white); }
+.svc-coming p { font-size: 13px; color: var(--dust); margin-top: 6px; line-height: 1.75; }
+.svc-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--ember); text-decoration: none; transition: gap var(--t); }
+.svc-link:hover { gap: 14px; }
+
+/* ── Responsive ──────────────────────────────────────── */
+@media(max-width:992px) {
+  .svc-top { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .svc-grid { grid-template-columns: 1fr; }
+  .svc-coming { flex-direction: column; gap: 16px; grid-column: auto; }
+}

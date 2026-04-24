@@ -1,0 +1,26 @@
+/* ============================================================
+   TESTIMONIALS SECTION STYLES
+   ============================================================ */
+
+/* ── Testimonials ─────────────────────────────────────── */
+.testimonials { background: var(--paper); }
+.test-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(52px, 7vw, 96px); line-height: .88; margin-bottom: 56px; }
+.test-title em { color: var(--ember); font-style: normal; }
+.t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.t-card { padding: 40px 32px; border: 1px solid rgba(13,13,13,.07); background: var(--white); transition: transform var(--t), box-shadow var(--t); }
+.t-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(13,13,13,.07); }
+.t-card.dark { background: var(--ink); border-color: transparent; }
+.t-stars { color: var(--ember); letter-spacing: 3px; font-size: 13px; margin-bottom: 16px; }
+.t-mark { font-family: 'DM Serif Display', serif; font-size: 72px; line-height: .45; color: var(--ember); display: block; margin-bottom: 18px; }
+.t-quote { font-size: 14px; line-height: 1.95; color: var(--ink); margin-bottom: 26px; font-style: italic; }
+.t-card.dark .t-quote { color: rgba(255,255,255,.58); }
+.t-name { font-weight: 700; font-size: 14px; }
+.t-card.dark .t-name { color: var(--white); }
+.t-role { font-size: 10px; color: var(--ember); letter-spacing: .1em; text-transform: uppercase; margin-top: 4px; }
+.t-result { margin-top: 16px; padding: 11px 15px; background: rgba(212,82,26,.06); border-left: 2px solid var(--ember); font-size: 12px; font-weight: 600; }
+.t-card.dark .t-result { color: rgba(255,255,255,.7); }
+
+/* ── Responsive ──────────────────────────────────────── */
+@media(max-width:992px) {
+  .t-grid { grid-template-columns: 1fr; }
+}
